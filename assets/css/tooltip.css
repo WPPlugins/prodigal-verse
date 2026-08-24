@@ -1,0 +1,125 @@
+/* Prodigal Verse tooltip. All knobs are custom properties (FR-8.1) so
+   themes override without !important; everything namespaced pv- (FR-8.3). */
+.pv-verse{
+	--pv-link-underline:currentColor;
+	cursor:pointer;
+	text-decoration:underline dotted var(--pv-link-underline);
+	text-underline-offset:2px;
+}
+button.pv-verse{
+	background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;
+	text-decoration:underline dotted var(--pv-link-underline);
+	text-underline-offset:2px;
+}
+.pv-invalid{border-bottom:1px dotted #c00;cursor:help}
+
+.pv-tooltip{
+	--pv-bg:#fff;
+	--pv-fg:#1a1a1a;
+	--pv-muted:#595959;
+	--pv-border:#d9d9d9;
+	--pv-accent:#1a1a1a;
+	--pv-radius:8px;
+	--pv-shadow:0 6px 24px rgba(0,0,0,.18);
+	--pv-font-size:0.95rem;
+	--pv-max-width:26rem;
+	--pv-max-height:320px;
+	position:absolute;z-index:99999;
+	max-width:var(--pv-max-width);
+	background:var(--pv-bg);color:var(--pv-fg);
+	border:1px solid var(--pv-border);border-radius:var(--pv-radius);
+	box-shadow:var(--pv-shadow);
+	font-size:var(--pv-font-size);line-height:1.55;
+	opacity:0;transition:opacity .12s ease;
+}
+.pv-tooltip.pv-open{opacity:1}
+.pv-tooltip[hidden]{display:none}
+.pv-tooltip__body{
+	max-height:var(--pv-max-height);
+	overflow-y:auto;
+	padding:.9rem 1rem .6rem;
+	overscroll-behavior:contain;
+}
+.pv-tooltip__passage+.pv-tooltip__passage{
+	margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--pv-border);
+}
+.pv-tooltip__text{margin:0}
+.pv-tooltip__text sup{
+	font-size:.7em;color:var(--pv-muted);
+	margin-right:.15em;line-height:0;
+}
+.pv-tooltip__ref{margin:.4rem 0 0;font-weight:600;font-size:.85em}
+.pv-tooltip__notice{margin:.4rem 0 0;font-size:.72em;color:var(--pv-muted)}
+.pv-tooltip__src{
+	display:flex;align-items:center;gap:.5em;flex-wrap:wrap;
+	padding:.55rem 1rem;border-top:1px solid var(--pv-border);
+	font-size:.8em;color:var(--pv-muted);
+}
+.pv-tooltip__src a{color:var(--pv-accent);text-decoration:underline}
+.pv-tooltip__badge{
+	display:flex;align-items:center;gap:.4em;
+	padding:.45rem 1rem;border-top:1px solid var(--pv-border);
+	font-size:.75em;color:var(--pv-muted);
+}
+.pv-tooltip__badge-link{
+	display:inline-flex;align-items:center;gap:.45em;
+	color:inherit;text-decoration:none;
+}
+.pv-tooltip__badge-link:hover{text-decoration:underline}
+/* Wordmark, not a square mark: height is fixed and width follows the
+   5:1 aspect ratio. Only one variant is ever shown. */
+.pv-logo{height:14px;width:auto;display:block}
+.pv-logo--dark{display:none}
+.pv-tooltip__arrow{
+	position:absolute;width:10px;height:10px;
+	background:var(--pv-bg);
+	border-left:1px solid var(--pv-border);border-top:1px solid var(--pv-border);
+	transform:rotate(45deg);
+}
+.pv-tooltip--below .pv-tooltip__arrow{top:-6px}
+.pv-tooltip--above .pv-tooltip__arrow{bottom:-6px;transform:rotate(225deg)}
+.pv-tooltip__close{display:none}
+
+/* Dark: automatic via prefers-color-scheme, plus the documented
+   .pv-tooltip--dark hook for themes (FR-8.2). */
+@media (prefers-color-scheme:dark){
+	.pv-tooltip{
+		--pv-bg:#222326;--pv-fg:#ececec;--pv-muted:#a8a8a8;
+		--pv-border:#44464b;--pv-accent:#ececec;
+		--pv-shadow:0 6px 24px rgba(0,0,0,.5);
+	}
+	.pv-logo--light{display:none}
+	.pv-logo--dark{display:block}
+}
+.pv-tooltip--dark{
+	--pv-bg:#222326;--pv-fg:#ececec;--pv-muted:#a8a8a8;
+	--pv-border:#44464b;--pv-accent:#ececec;
+	--pv-shadow:0 6px 24px rgba(0,0,0,.5);
+}
+.pv-tooltip--dark .pv-logo--light{display:none}
+.pv-tooltip--dark .pv-logo--dark{display:block}
+/* A light-themed tooltip forced inside a dark-mode OS must still use
+   the dark-on-light wordmark. */
+@media (prefers-color-scheme:dark){
+	.pv-tooltip--light .pv-logo--light{display:block}
+	.pv-tooltip--light .pv-logo--dark{display:none}
+}
+
+/* Small viewports: bottom sheet (FR-6.6). */
+@media (max-width:479px){
+	.pv-tooltip{
+		position:fixed;left:0!important;right:0;bottom:0;top:auto!important;
+		max-width:none;border-radius:var(--pv-radius) var(--pv-radius) 0 0;
+		border-left:0;border-right:0;border-bottom:0;
+	}
+	.pv-tooltip__arrow{display:none}
+	.pv-tooltip__close{
+		display:block;position:absolute;top:.3rem;right:.5rem;
+		background:none;border:0;font-size:1.3rem;line-height:1;
+		color:var(--pv-muted);cursor:pointer;padding:.25rem;
+	}
+}
+
+@media (prefers-reduced-motion:reduce){
+	.pv-tooltip{transition:none}
+}

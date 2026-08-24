@@ -1,0 +1,229 @@
+# Copyright (C) 2026 Prodigal
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bible Verse Tooltips – Prodigal Verse 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prodigal-verse\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-17T16:50:27+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: prodigal-verse\n"
+
+#. Plugin Name of the plugin
+#: prodigal-verse.php
+msgid "Bible Verse Tooltips – Prodigal Verse"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: prodigal-verse.php
+msgid "https://prodigal.org/prodigal-verse-bible-verse-tooltips/"
+msgstr ""
+
+#. Description of the plugin
+#: prodigal-verse.php
+msgid "Bible verses appear on hover. Three translations included, and the plugin makes no external requests at all — it works fully offline."
+msgstr ""
+
+#. Author of the plugin
+#: prodigal-verse.php
+#: includes/class-renderer.php:166
+msgid "Prodigal"
+msgstr ""
+
+#. Author URI of the plugin
+#: prodigal-verse.php
+msgid "https://prodigal.org/"
+msgstr ""
+
+#: includes/class-plugin.php:163
+#: includes/class-settings.php:71
+#: includes/class-settings.php:72
+#: includes/class-settings.php:198
+msgid "Prodigal Verse"
+msgstr ""
+
+#: includes/class-plugin.php:164
+msgid "Prodigal Verse displays Bible verse text bundled with the plugin. It contacts no external server, sets no cookies, and collects no visitor data. Verse tooltips may contain a link to prodigal.org; the only outbound traffic is a visitor’s own click on that visible link."
+msgstr ""
+
+#: includes/class-renderer.php:158
+msgid "Read full chapter"
+msgstr ""
+
+#: includes/class-renderer.php:164
+msgid "Brought to you by"
+msgstr ""
+
+#: includes/class-renderer.php:165
+msgid "Brought to you by Prodigal"
+msgstr ""
+
+#: includes/class-renderer.php:167
+msgid "Close"
+msgstr ""
+
+#: includes/class-rest.php:90
+#: admin/js/editor-gutenberg.js:57
+msgid "That reference could not be understood."
+msgstr ""
+
+#. translators: %s: reference display.
+#: includes/class-rest.php:108
+#, php-format
+msgid "“%s” was not found in this translation."
+msgstr ""
+
+#: includes/class-settings.php:156
+msgid "Some verses asked for a translation that isn’t installed."
+msgstr ""
+
+#: includes/class-settings.php:157
+msgid "They were shown in your default translation instead."
+msgstr ""
+
+#. translators: 1: translation the author asked for, 2: the reference it appeared on.
+#: includes/class-settings.php:165
+#, php-format
+msgid "%1$s — first seen on %2$s"
+msgstr ""
+
+#: includes/class-settings.php:174
+msgid "Dismiss this list"
+msgstr ""
+
+#: includes/class-settings.php:205
+msgid "Default Bible translation"
+msgstr ""
+
+#. translators: 1: translation name, 2: abbreviation.
+#: includes/class-settings.php:215
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: includes/class-settings.php:227
+msgid "Automatically link Bible references"
+msgstr ""
+
+#: includes/class-settings.php:231
+msgid "Find Bible references I haven’t marked up and turn them into verse links."
+msgstr ""
+
+#: includes/class-settings.php:236
+msgid "Also link whole-chapter references such as “Psalm 23” or “Romans 8”."
+msgstr ""
+
+#: includes/class-settings.php:242
+msgid "Never link these"
+msgstr ""
+
+#: includes/class-settings.php:246
+msgid "One phrase per line. Useful if a name or number on your site is being matched by mistake."
+msgstr ""
+
+#: includes/class-settings.php:250
+msgid "Show “Read full chapter” link"
+msgstr ""
+
+#: includes/class-settings.php:254
+msgid "Include a link to read the full chapter on prodigal.org. Opens in a new tab."
+msgstr ""
+
+#: includes/class-settings.php:259
+msgid "Show Prodigal attribution"
+msgstr ""
+
+#: includes/class-settings.php:263
+msgid "Show the Prodigal logo and credit in verse tooltips. Optional — it helps support development of this free plugin."
+msgstr ""
+
+#: includes/class-settings.php:272
+msgid "How to Use It"
+msgstr ""
+
+#: includes/class-settings.php:273
+msgid "References you have already written — like John 3:16 — are linked automatically. Nothing to do."
+msgstr ""
+
+#: includes/class-settings.php:274
+msgid "To hang a verse on your own words instead of the citation, wrap any phrase in the Prodigal Verse shortcode:"
+msgstr ""
+
+#: includes/class-settings.php:276
+msgid "Pick a translation for a single verse:"
+msgstr ""
+
+#: includes/class-settings.php:278
+msgid "Ranges and multiple passages work too:"
+msgstr ""
+
+#: includes/class-settings.php:281
+msgid "Bundled translation IDs: web (World English Bible), kjv (King James Version), bsb (Berean Standard Bible)."
+msgstr ""
+
+#: includes/class-settings.php:282
+msgid "The “Insert Bible Verse” button in the editor toolbar does all of this for you. Where available, [verse] also works as a shorthand."
+msgstr ""
+
+#: includes/class-settings.php:284
+msgid "Try it — hover this: "
+msgstr ""
+
+#. translators: %s: the unparseable reference.
+#: includes/class-shortcode.php:116
+#, php-format
+msgid "Prodigal Verse: could not parse the reference \"%s\"."
+msgstr ""
+
+#. translators: %s: the reference that has no text.
+#: includes/class-shortcode.php:139
+#, php-format
+msgid "Prodigal Verse: \"%s\" was not found in the selected translation."
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:62
+msgid "Site default"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:68
+#: admin/js/editor-gutenberg.js:131
+#: admin/js/editor-gutenberg.js:156
+msgid "Insert Bible Verse"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:72
+msgid "Reference"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:73
+msgid "e.g. John 3:16 or Rom 5:8; Eph 2:8-9"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:80
+msgid "Translation"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:88
+msgid "Link text"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:89
+msgid "The reference itself"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:90
+msgid "The words readers will see and hover. Leave empty to show the reference."
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:109
+msgid "Cancel"
+msgstr ""
+
+#: admin/js/editor-gutenberg.js:117
+msgid "Insert"
+msgstr ""

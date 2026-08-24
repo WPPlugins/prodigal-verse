@@ -1,0 +1,34 @@
+{
+  "versions": [
+    {
+      "id": "web",
+      "abbr": "WEB",
+      "name": "World English Bible",
+      "language": "en",
+      "license": "public-domain",
+      "copyright_notice": null,
+      "provider": "local",
+      "default": true
+    },
+    {
+      "id": "kjv",
+      "abbr": "KJV",
+      "name": "King James Version",
+      "language": "en",
+      "license": "public-domain-us",
+      "copyright_notice": "Rights in the Authorized (King James) Version in the United Kingdom are vested in the Crown.",
+      "provider": "local",
+      "default": false
+    },
+    {
+      "id": "bsb",
+      "abbr": "BSB",
+      "name": "Berean Standard Bible",
+      "language": "en",
+      "license": "public-domain",
+      "copyright_notice": "The Holy Bible, Berean Standard Bible, BSB — produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee. Dedicated to the public domain.",
+      "provider": "local",
+      "default": false
+    }
+  ]
+}
