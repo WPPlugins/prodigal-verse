@@ -4,7 +4,7 @@ Tags: bible, bible verse, scripture, tooltip, church
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,10 +99,16 @@ An optional, off-by-default credit line in the tooltip — "Brought to you by Pr
 
 == Upgrade Notice ==
 
+= 1.0.1 =
+Fixes the classic and Elementor editor button continuing to use a cached script after an update.
+
 = 1.0.0 =
 First release.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix: the "Insert Bible Verse" button in the classic editor and Elementor's Text Editor could keep running a cached copy of its script after the plugin was updated. The script URL now carries the plugin version.
 
 = 1.0.0 =
 * Automatic detection of Bible references already written in your posts.

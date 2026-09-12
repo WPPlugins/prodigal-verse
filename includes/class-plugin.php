@@ -186,7 +186,16 @@ class Prodigal_Verse_Plugin {
 	 * @param array $plugins TinyMCE external plugin map.
 	 */
 	public function mce_plugin( array $plugins ): array {
-		$plugins['prodigal_verse'] = plugins_url( 'admin/js/editor-classic.js', PRODIGAL_VERSE_FILE );
+		// TinyMCE loads external plugins by bare URL and WordPress appends
+		// only its own core cache suffix, so without our version here a
+		// browser keeps running the previous release's script after an
+		// update -- which is how editors went on inserting the retired
+		// [bibleverse] tag after the rename.
+		$plugins['prodigal_verse'] = add_query_arg(
+			'ver',
+			PRODIGAL_VERSE_VERSION,
+			plugins_url( 'admin/js/editor-classic.js', PRODIGAL_VERSE_FILE )
+		);
 		return $plugins;
 	}
 
