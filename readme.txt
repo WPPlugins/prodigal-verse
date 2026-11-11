@@ -4,7 +4,7 @@ Tags: bible, bible verse, scripture, tooltip, church
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,8 @@ Bible verses appear on hover. Three translations included, and the plugin makes 
 == Description ==
 
 Prodigal Verse shows your readers a Bible verse the moment they hover it — without sending them away from what they're reading. It finds references you've already written, like "John 3:16", and turns them into verse links automatically. When you want more control, you can link any phrase you choose: "for God so loved the world" instead of the citation.
+
+https://www.youtube.com/watch?v=OEPOvapA8A0
 
 **Everything runs on your own server.** Three complete translations — the World English Bible, King James Version, and Berean Standard Bible — ship with the plugin. There is no API key to request, no account to create, and no request to any outside service. Your site keeps working if someone else's service goes down, because there is no other service. Your readers' data never leaves your site.
 
@@ -99,6 +101,9 @@ An optional, off-by-default credit line in the tooltip — "Brought to you by Pr
 
 == Upgrade Notice ==
 
+= 1.0.3 =
+Corrects the help text on the settings page. No functional changes.
+
 = 1.0.2 =
 Confirms compatibility with WordPress 7.1. No functional changes.
 
@@ -109,6 +114,10 @@ Fixes the classic and Elementor editor button continuing to use a cached script 
 First release.
 
 == Changelog ==
+
+= 1.0.3 =
+* Fix: the settings page mentioned a `[verse]` shorthand that does not exist. The shortcode is `[prodigal_verse]`.
+* Added a walkthrough video to the plugin page.
 
 = 1.0.2 =
 * Tested with WordPress 7.1.

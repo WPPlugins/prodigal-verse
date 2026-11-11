@@ -167,7 +167,7 @@ msgid "Bundled translation IDs: web (World English Bible), kjv (King James Versi
 msgstr ""
 
 #: includes/class-settings.php:282
-msgid "The “Insert Bible Verse” button in the editor toolbar does all of this for you. Where available, [verse] also works as a shorthand."
+msgid "The “Insert Bible Verse” button in the editor toolbar does all of this for you."
 msgstr ""
 
 #: includes/class-settings.php:284

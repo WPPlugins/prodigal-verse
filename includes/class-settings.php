@@ -279,7 +279,7 @@ class Prodigal_Verse_Settings {
 				<code>[prodigal_verse ref="Ephesians 2:8-9"]…[/prodigal_verse]</code>
 				<code>[prodigal_verse ref="John 3:16; Romans 5:8"]…[/prodigal_verse]</code></p>
 			<p><?php esc_html_e( 'Bundled translation IDs: web (World English Bible), kjv (King James Version), bsb (Berean Standard Bible).', 'prodigal-verse' ); ?></p>
-			<p><?php esc_html_e( 'The “Insert Bible Verse” button in the editor toolbar does all of this for you. Where available, [verse] also works as a shorthand.', 'prodigal-verse' ); ?></p>
+			<p><?php esc_html_e( 'The “Insert Bible Verse” button in the editor toolbar does all of this for you.', 'prodigal-verse' ); ?></p>
 			<p>
 				<?php esc_html_e( 'Try it — hover this: ', 'prodigal-verse' ); ?>
 				<?php echo do_shortcode( '[prodigal_verse ref="John 3:16"]a live example[/prodigal_verse]' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
