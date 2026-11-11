@@ -3,7 +3,7 @@
  * Plugin Name:       Bible Verse Tooltips – Prodigal Verse
  * Plugin URI:        https://prodigal.org/prodigal-verse-bible-verse-tooltips/
  * Description:       Bible verses appear on hover. Three translations included, and the plugin makes no external requests at all — it works fully offline.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.0
  * Requires PHP:      8.0
  * Author:            Prodigal
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PRODIGAL_VERSE_VERSION', '1.0.1' );
+define( 'PRODIGAL_VERSE_VERSION', '1.0.2' );
 define( 'PRODIGAL_VERSE_FILE', __FILE__ );
 define( 'PRODIGAL_VERSE_DIR', plugin_dir_path( __FILE__ ) );
 
