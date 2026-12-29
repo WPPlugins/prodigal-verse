@@ -2,9 +2,9 @@
 Contributors: prodigalorg
 Tags: bible, bible verse, scripture, tooltip, church
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,6 +101,9 @@ An optional, off-by-default credit line in the tooltip — "Brought to you by Pr
 
 == Upgrade Notice ==
 
+= 1.0.4 =
+Confirms compatibility with WordPress 7.2. No functional changes.
+
 = 1.0.3 =
 Corrects the help text on the settings page. No functional changes.
 
@@ -114,6 +117,9 @@ Fixes the classic and Elementor editor button continuing to use a cached script 
 First release.
 
 == Changelog ==
+
+= 1.0.4 =
+* Tested with WordPress 7.2.
 
 = 1.0.3 =
 * Fix: the settings page mentioned a `[verse]` shorthand that does not exist. The shortcode is `[prodigal_verse]`.
